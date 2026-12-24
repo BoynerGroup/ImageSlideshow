@@ -5,24 +5,24 @@ import PackageDescription
 let package = Package(
     name: "ImageSlideshow",
     platforms: [
-        .iOS(.v10),
+        .iOS(.v13),
     ],
     products: [
         .library(
             name: "ImageSlideshow",
             targets: ["ImageSlideshow"]),
         .library(
-            name: "ImageSlideshow/Alamofire",
+            name: "ImageSlideshowAlamofire",
             targets: ["ImageSlideshowAlamofire"]),
         .library(
-            name: "ImageSlideshow/SDWebImage",
+            name: "ImageSlideshowSDWebImage",
             targets: ["ImageSlideshowSDWebImage"]),
         .library(
-            name: "ImageSlideshow/Kingfisher",
+            name: "ImageSlideshowKingfisher",
             targets: ["ImageSlideshowKingfisher"])
     ],
     dependencies: [
-        .package(url: "https://github.com/onevcat/Kingfisher.git", from: "7.0.0"),
+        .package(url: "https://github.com/onevcat/Kingfisher.git", from: "8.0.0"),
         .package(url: "https://github.com/Alamofire/AlamofireImage.git", from: "4.0.0"),
         .package(url: "https://github.com/SDWebImage/SDWebImage.git", from: "5.1.0")
     ],
